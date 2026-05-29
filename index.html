@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link href="style.css" rel="stylesheet" />
+    <link
+         rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="container">
+        <div class="top-bar">
+            <div>
+                <p class="eyebrow">Live rates</p>
+                <h1>Currency Converter</h1>
+            </div>
+            <button class="theme-toggle" type="button" aria-label="Switch to dark mode">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+        </div>
+        <form>
+            <div class="amount">
+                <label for="amount">Enter Amount</label>
+                <input id="amount" value="1" type="number" min="1" step="0.01" />
+            </div>
+            <div class="dropdown">
+                <div class="from">
+                    <label for="from-currency">From</label>
+                <div class="select-container">
+                    <img src="https://flagsapi.com/US/flat/64.png" />
+                    <select id="from-currency" name="from">
+                    </select>
+                    </div>
+                </div>
+                <button class="swap-btn" type="button" aria-label="Swap currencies">
+                    <i class="fa-solid fa-arrow-right-arrow-left"></i>
+                </button>
+                <div class="to">
+                <label for="to-currency">To</label>
+                <div class="select-container">
+                    <img src="https://flagsapi.com/IN/flat/64.png" />
+                    <select id="to-currency" name="to">
+                    </select>
+                </div>
+            </div>
+        </div>
+        <div class="msg" aria-live="polite"></div>
+        <button class="convert-btn">Get Exchange Rate</button>
+        </form>
+    </div>
+
+    <script src="code.js"></script>
+    <script src="app.js"></script>
+</body>
+</html> 
